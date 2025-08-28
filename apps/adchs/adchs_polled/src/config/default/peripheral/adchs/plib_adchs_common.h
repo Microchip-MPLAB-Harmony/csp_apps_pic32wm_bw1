@@ -90,6 +90,7 @@ typedef enum
   #define  ADCHS_CH1  (1U)
   #define  ADCHS_CH2  (2U)
   #define  ADCHS_CH3  (3U)
+  #define  ADCHS_CH4  (4U)
   #define  ADCHS_CH5  (5U)
   #define  ADCHS_CH6  (6U)
   #define  ADCHS_CH7  (7U)
