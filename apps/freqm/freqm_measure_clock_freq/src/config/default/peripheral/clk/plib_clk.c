@@ -186,12 +186,12 @@ void CLOCK_Initialize( void )
 
     /* Set up Reference Clock 4 */
     /* REFO4CON register */
-    /* ROSEL =  LPRC */
+    /* ROSEL =  SOSC */
     /* DIVSWEN = 1 */
     /* RSLP = false */ 
     /* SIDL = false */ 
     /* RODIV = 0 */
-    CRU_REGS->CRU_REFO4CON = 0x204U;
+    CRU_REGS->CRU_REFO4CON = 0x203U;
 
     /* Enable oscillator (ON bit) and Enable Output (OE bit) */
     CRU_REGS->CRU_REFO4CONSET = 0x00001000U | 0x00008000U;
