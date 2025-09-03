@@ -9,4 +9,4 @@ package:
   dependencies:
     - name: "csp"
       type: "package"
-      version: "dev"
+      version: "v3.23.0"
