@@ -236,7 +236,7 @@
       </toolsSet>
       <packs>
         <pack name="PIC32WM_DFP" vendor="Microchip" version="1.0.29"/>
-        <pack name="CMSIS" vendor="ARM" version="5.8.0"/>
+        <pack name="CMSIS" vendor="ARM" version="5.9.0"/>
       </packs>
       <ScriptingSettings>
       </ScriptingSettings>

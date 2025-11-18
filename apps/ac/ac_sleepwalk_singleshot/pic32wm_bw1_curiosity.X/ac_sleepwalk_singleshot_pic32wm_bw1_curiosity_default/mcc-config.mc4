@@ -18,7 +18,7 @@ generatedFileHashHistoryMap:
 - file: ..\src\config\default\PIC32WM_BW1.ld
   hash: 40129f121940b68d50ac1665c16fb3674e641a07e4b9eadabcdfe52ca1b81f30
 - file: ..\src\config\default\definitions.h
-  hash: ad94be3812f2617fbd2a641bd36eb9d2d6d85451fc747b42c4349402ec43af17
+  hash: f72f48e9c181e8517b011fb7f84f8a80b7800363cacc864c0ad778f96969b984
 - file: ..\src\config\default\device.h
   hash: a6548a533ff98c29a806547b510d8318743b7a15622f98770a90f23eb9fdd7ce
 - file: ..\src\config\default\device_cache.h
@@ -28,7 +28,7 @@ generatedFileHashHistoryMap:
 - file: ..\src\config\default\exceptions.c
   hash: de00e84d46e0d8933ee2fae9d699e08456443d4f80ac78f87edada9c35a9d15f
 - file: ..\src\config\default\initialization.c
-  hash: c2ca8c4c0202489b8d94f70038463cffcdedfb24cb8a4e353ff21b4db4b8e6cc
+  hash: fbb0fe8f8075e503bdb4196538ef0a1a00cbd4213ea8c8e64c778838334f0431
 - file: ..\src\config\default\interrupts.c
   hash: 23814d1153a411307c092ab3ba8b787ce8f04d84a425b60a7231e67974c04a02
 - file: ..\src\config\default\interrupts.h
