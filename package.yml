@@ -1,7 +1,7 @@
 package:
   format-version: "1.0.0"
   name: "csp_apps_pic32wm_bw1"
-  version: "v1.0.1"
+  version: "v1.0.2"
   type: "application"
   status: "production"
   required: false
